@@ -3,3 +3,4 @@ last
 .claude
 # Dependencies and local tool caches (never commit)
 node_modules/
+config.bat
